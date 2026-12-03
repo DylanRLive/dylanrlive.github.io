@@ -226,7 +226,8 @@
 
 
 <script>
-    var year = new Date().getFullYear();
+    var now = new Date();
+    var year = now.getMonth() === 11 ? now.getFullYear() + 1 : now.getFullYear();
     document.getElementById("footer-text").innerHTML =
         "&copy; " + "2019 - " + year + " Dylan Royle. Some rights reserved. Icons are owned by their respective copyright and trademark holders.";
 
